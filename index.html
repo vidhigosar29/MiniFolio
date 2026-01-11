@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ede9fe;
+            padding: 40px;
+        }
+
+        #container{
+            background-color: #f5f5f5;
+            max-width: 600px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 14px;
+        }
+        h1, #skills , #about , #content
+        {
+
+            text-align: center;
+         }
+
+         #skill{
+            display: inline-block;
+            background: white;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: #6d28d9;
+            margin: 5px;
+         }
+
+         #actions{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px;
+         }
+
+         button{
+            background-color: #6d28d9;
+            padding: 12px 18px;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            border: 0;
+        }
+        button:hover {
+            cursor: pointer;
+        }
+        #content{
+
+            background-color: white;
+            padding: 16px;
+            border-radius: 8px;
+            display: none;
+        }
+
+        #highlight{
+
+            color: #6d28d9;
+            font-weight: bold;
+        }
+
+
+        @media(max-width:800px)
+        {
+            #actions{
+
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="container"> 
+        <h1>VIDHI</h1>
+        <p id="about">I AM LEARNING <span id="highlight"> MERN STACK </span> DEVELOPMENT</p>
+        <div id="skills">
+            <p id="skill">HTML</p>
+            <P id="skill">CSS</P>
+            <P id="skill">JS</P>
+        </div>
+        <div id="actions">
+
+            <button onclick="showAbout()">ABOUT US</button>
+             <button onclick="showCert()">CERTIFICATE</button>
+              <button onclick="showContact()">CONTACT US</button>
+               <button onclick="showProjects()">PROJECTS</button>
+        </div>
+        <div id="content"></div>
+    </div>
+    <script>
+        let contentBox = document.getElementById("content");
+        function showAbout()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "I AM STUDYING IT ENGINEERING";
+        }
+         function showCert()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "java full stack developement";
+        } function showContact()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "83694xxxxx";
+        } function showProjects()
+        {
+            contentBox.style.display = "block";
+            contentBox.innerText = "VIRTUAL BANKING SYSTEM , PET CONNECT APPLICATION";
+        }
+
+
+
+
+    </script>
+</body>
+</html>
